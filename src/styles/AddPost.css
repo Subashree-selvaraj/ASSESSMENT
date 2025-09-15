@@ -1,0 +1,28 @@
+.addpost-container {
+    padding: 20px;
+    font-family: Arial, sans-serif;
+  }
+  
+  .addpost-form {
+    display: flex;
+    flex-direction: column;
+    width: 300px;
+  }
+  
+  .addpost-form input,
+  .addpost-form textarea {
+    margin-bottom: 10px;
+    padding: 8px;
+    border-radius: 4px;
+    border: 1px solid #ccc;
+  }
+  
+  .addpost-form button {
+    padding: 8px;
+    background: #28a745;
+    color: #fff;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+  }
+  
